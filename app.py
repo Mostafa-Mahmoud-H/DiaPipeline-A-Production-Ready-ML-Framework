@@ -10,7 +10,7 @@ st.set_page_config(page_title="Diabetes Prediction App", page_icon="🩺")
 
 @st.cache_resource 
 def load_model():
-    model_path = r"D:\ALL WORK FLOW\Machine_Learning\Some_Regression_Models\Logistic_Regression\LogisticRegressionProjects\DiabetesProject\Diabetes_Prediction_Project\models\LogisticReggModel.pkl"
+    model_path = r"models\LogisticReggModel.pkl"
     return joblib.load(model_path)
 
 model = load_model()
